@@ -1,0 +1,7 @@
+{
+  "name": "Mi Universidad",
+  "short_name": "Uni",
+  "start_url": "index.html",
+  "display": "standalone",
+  "icons": []
+}
